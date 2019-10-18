@@ -4,4 +4,4 @@
 
 This Wiki will be a guide to those launching into web development, detailing what programs are required, how to install said programs, including detailed documentation for the more tedious things involved with web development.
 
-https://github.com/larchea/larchea-wiki/wiki/Requirements
+Categories are listed, in order, on the right side of this page.

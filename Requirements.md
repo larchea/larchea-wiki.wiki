@@ -27,9 +27,14 @@ https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup
 
 *Arch Linux:*
 
-    https://aur.archlinux.org/packages/gitkraken/
+    # The following requires 'fakeroot' to be installed, done by: pacman -S fakeroot
+    git clone https://aur.archlinux.org/gitkraken.git
+    cd gitcraken
+    makepkg -si
 
 ### GitHub Desktop: https://desktop.github.com/
+
+*Windows:*
 
 (Install SSH key on computer and record pub on user account on GitHub)
 
@@ -38,10 +43,6 @@ BE SURE to add the ssh key to the ssh agent:
 https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
 
 https://github.com/PowerShell/Win32-OpenSSH/releases
-
-I went with this:
-
-https://github.com/PowerShell/Win32-OpenSSH/releases/download/v7.7.2.0p1-Beta/OpenSSH-Win64.zip, but it is beta. You may be able to find one better suited to your needs.
 
 You will have to open the SSH file whenever it is downloaded and click on 'ssh-keygen' and follow the steps the command prompt gives you.
 
@@ -72,19 +73,23 @@ https://notepad-plus-plus.org/download/
 
 ### Go: https://golang.org/dl/
 
+Documentation: https://golang.org/doc/
+
 *Arch Linux:*
 
     pacman -S go
 
 *Solus:*
 
-   eopkg install go
+    eopkg install go
 
 *FreeBSD:*
 
-   pkg install go
+    pkg install go
 
-### HUGO: gohugo.io
+### HUGO: https://gohugo.io/
+
+Documentation: https://gohugo.io/documentation/
 
 *Arch Linux:*
 
@@ -110,17 +115,17 @@ https://knowledge.autodesk.com/customer-service/network-license-administration/g
 
 Clone repositories
 
-Do the following in sequence.
+Do the following in sequence:
 
-cd Documents/GitHub/ElijahSkinner
-git clone git@github.com:ElijahSkinner/elijah.web-source-.git
-cd elijah.web-source-.git/
-git submodule add -b master git@github.com:ElijahSkinner/elijah.davsk.net.git public
-cd themes
-git clone https://github.com/kakawait/hugo-tranquilpeak-theme.git
-cd ..
-git submodule init
-git pull --recurse-submodules
+    cd Documents/GitHub/ElijahSkinner
+    git clone git@github.com:ElijahSkinner/elijah.web-source-.git
+    cd elijah.web-source-.git/
+    git submodule add -b master git@github.com:ElijahSkinner/elijah.davsk.net.git public
+    cd themes
+    git clone https://github.com/kakawait/hugo-tranquilpeak-theme.git
+    cd ..
+    git submodule init
+    git pull --recurse-submodules
 
 Deploy web site
 
